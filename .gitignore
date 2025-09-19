@@ -1,0 +1,10 @@
+.env
+Lib/
+Scripts/
+Share/
+temp_frames/
+temp_search_files/
+uploaded_files/
+clear_qdrant_data.py
+docker-compose.yml
+include/
